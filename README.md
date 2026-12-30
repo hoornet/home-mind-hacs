@@ -56,6 +56,8 @@ A running [Home Mind server](https://github.com/hoornet/home-mind), which handle
 
 Once configured, Home Mind appears as a conversation agent in Assist. Use it from the Assist dialog, set it as the default agent for a voice pipeline, or reach it through Wyoming-protocol voice satellites.
 
+Everyone who writes to Home Mind in the app has a memory of their own, and all voice satellites share one. Anyone who can talk to a satellite can hear what that one remembers, teach it something new or, after a yes, have it forget something. What you tell it in the app isn't heard there.
+
 ### Example commands
 
 - "What's the temperature in the living room?"
